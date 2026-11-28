@@ -4,9 +4,9 @@ Five fictional, composite personas built from the group's stakeholder interviews
 
 ---
 
-Persona summaries (fictional composites from our stakeholder interviews; names are invented):
+Persona summaries (fictional composites from our stakeholder interviews; personas are anonymous and identified only by number):
 
-Persona 1: Sara
+Persona 1: Early-morning student commuter
 Identity: York University student who commutes to campus by subway
 Based on: Interview 1
 Needs:
@@ -18,7 +18,7 @@ Worries:
 - Longer commutes by bus, and having to leave earlier to get to class on time
 - Other students and staff facing the same transportation problems
 
-Persona 2: Marcus
+Persona 2: Staff commuter
 Identity: University staff member who takes the subway to work
 Based on: Interviews 2 and 4
 Needs:
@@ -31,7 +31,7 @@ Worries:
 - The new system being installed and then forgotten
 - Losing platform space and having to change his route through the station
 
-Persona 3: Jordan
+Persona 3: Midday student commuter from downtown
 Identity: York University undergraduate who commutes on Line 1 from downtown
 Based on: Interview 3
 Needs:
@@ -46,7 +46,7 @@ Worries:
 - Sensors tuned only to morning and evening peaks and ignoring midday crowding
 - Work overrunning into exam periods
 
-Persona 4: Noah
+Persona 4: Rush-hour student commuter from Vaughan
 Identity: York University student who commutes from Vaughan on Line 1
 Based on: Interviews 4 and 2
 Needs:
@@ -59,7 +59,7 @@ Worries:
 - Passenger-counting sensors turning out to be cameras that collect riders' data without telling them
 - The TTC spending $3 million and riders not being able to tell anything changed
 
-Persona 5: Priya
+Persona 5: Regular student commuter
 Identity: University student who regularly commutes to campus using the TTC
 Based on: Interview 5
 Needs:

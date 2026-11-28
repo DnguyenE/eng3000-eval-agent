@@ -22,7 +22,7 @@
     { "group": "who", "interest": "what they gain or risk", "at_the_table": true }
   ],
   "persona_concerns": [
-    { "persona": "persona name", "concern": "a need or worry they raised", "addressed": "yes | partly | no", "covered_by": "the finding, condition or project feature that covers it, or what is missing" }
+    { "persona": "persona label as given, e.g. Persona 3", "concern": "a need or worry they raised", "addressed": "yes | partly | no", "covered_by": "the finding, condition or project feature that covers it, or what is missing" }
   ],
   "q1": {
     "score": 2,
